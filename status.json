@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-11-29T00:34:40+00:00",
-  "last_success_at": "2026-11-29T00:34:40+00:00",
+  "checked_at": "2026-11-29T08:42:49+00:00",
+  "last_success_at": "2026-11-29T08:42:49+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "parse",
-    "date": "2026-11-28",
-    "source": "https://www.merriam-webster.com/word-of-the-day/parse-2026-11-28"
+    "word": "extraneous",
+    "date": "2026-11-29",
+    "source": "https://www.merriam-webster.com/word-of-the-day/extraneous-2026-11-29"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 36,
+  "pending_review": 37,
   "resolved_without_root": 0
 }
