@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-01T10:51:26+00:00",
-  "last_success_at": "2026-12-01T10:51:26+00:00",
+  "checked_at": "2026-12-02T08:57:57+00:00",
+  "last_success_at": "2026-12-02T08:57:57+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "cerebral",
-    "date": "2026-12-01",
-    "source": "https://www.merriam-webster.com/word-of-the-day/cerebral-2026-12-01"
+    "word": "irrupt",
+    "date": "2026-12-02",
+    "source": "https://www.merriam-webster.com/word-of-the-day/irrupt-2026-12-02"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 39,
+  "pending_review": 40,
   "resolved_without_root": 0
 }
