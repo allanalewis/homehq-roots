@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-03T11:30:50+00:00",
-  "last_success_at": "2026-12-03T11:30:50+00:00",
+  "checked_at": "2026-12-04T07:52:47+00:00",
+  "last_success_at": "2026-12-04T07:52:47+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "maelstrom",
-    "date": "2026-12-03",
-    "source": "https://www.merriam-webster.com/word-of-the-day/maelstrom-2026-12-03"
+    "word": "erstwhile",
+    "date": "2026-12-04",
+    "source": "https://www.merriam-webster.com/word-of-the-day/erstwhile-2026-12-04"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 41,
+  "pending_review": 42,
   "resolved_without_root": 0
 }
