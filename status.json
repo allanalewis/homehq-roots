@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-04T23:53:33+00:00",
-  "last_success_at": "2026-12-04T23:53:33+00:00",
+  "checked_at": "2026-12-05T07:40:03+00:00",
+  "last_success_at": "2026-12-05T07:40:03+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "erstwhile",
-    "date": "2026-12-04",
-    "source": "https://www.merriam-webster.com/word-of-the-day/erstwhile-2026-12-04"
+    "word": "permeable",
+    "date": "2026-12-05",
+    "source": "https://www.merriam-webster.com/word-of-the-day/permeable-2026-12-05"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 42,
+  "pending_review": 43,
   "resolved_without_root": 0
 }
