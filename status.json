@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-06T03:56:51+00:00",
-  "last_success_at": "2026-12-06T03:56:51+00:00",
+  "checked_at": "2026-12-06T13:25:05+00:00",
+  "last_success_at": "2026-12-06T13:25:05+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "permeable",
-    "date": "2026-12-05",
-    "source": "https://www.merriam-webster.com/word-of-the-day/permeable-2026-12-05"
+    "word": "aficionado",
+    "date": "2026-12-06",
+    "source": "https://www.merriam-webster.com/word-of-the-day/aficionado-2026-12-06"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 43,
+  "pending_review": 44,
   "resolved_without_root": 0
 }
