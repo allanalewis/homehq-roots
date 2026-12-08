@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-08T04:22:04+00:00",
-  "last_success_at": "2026-12-08T04:22:04+00:00",
+  "checked_at": "2026-12-08T16:39:38+00:00",
+  "last_success_at": "2026-12-08T16:39:38+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "debonair",
-    "date": "2026-12-07",
-    "source": "https://www.merriam-webster.com/word-of-the-day/debonair-2026-12-07"
+    "word": "vis-à-vis",
+    "date": "2026-12-08",
+    "source": "https://www.merriam-webster.com/word-of-the-day/vis-vis-2026-12-08"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 45,
+  "pending_review": 46,
   "resolved_without_root": 0
 }
