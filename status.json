@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-09T02:34:31+00:00",
-  "last_success_at": "2026-12-09T02:34:31+00:00",
+  "checked_at": "2026-12-09T16:34:27+00:00",
+  "last_success_at": "2026-12-09T16:34:27+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "vis-à-vis",
-    "date": "2026-12-08",
-    "source": "https://www.merriam-webster.com/word-of-the-day/vis-vis-2026-12-08"
+    "word": "orotund",
+    "date": "2026-12-09",
+    "source": "https://www.merriam-webster.com/word-of-the-day/orotund-2026-12-09"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 46,
+  "pending_review": 47,
   "resolved_without_root": 0
 }
