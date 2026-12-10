@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-09T16:34:27+00:00",
-  "last_success_at": "2026-12-09T16:34:27+00:00",
+  "checked_at": "2026-12-10T06:50:55+00:00",
+  "last_success_at": "2026-12-10T06:50:55+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "orotund",
-    "date": "2026-12-09",
-    "source": "https://www.merriam-webster.com/word-of-the-day/orotund-2026-12-09"
+    "word": "beguile",
+    "date": "2026-12-10",
+    "source": "https://www.merriam-webster.com/word-of-the-day/beguile-2026-12-10"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 47,
+  "pending_review": 48,
   "resolved_without_root": 0
 }
