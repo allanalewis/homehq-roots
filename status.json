@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-11T00:05:14+00:00",
-  "last_success_at": "2026-12-11T00:05:14+00:00",
+  "checked_at": "2026-12-11T14:58:48+00:00",
+  "last_success_at": "2026-12-11T14:58:48+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "beguile",
-    "date": "2026-12-10",
-    "source": "https://www.merriam-webster.com/word-of-the-day/beguile-2026-12-10"
+    "word": "sophistry",
+    "date": "2026-12-11",
+    "source": "https://www.merriam-webster.com/word-of-the-day/sophistry-2026-12-11"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 48,
+  "pending_review": 49,
   "resolved_without_root": 0
 }
