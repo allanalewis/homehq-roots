@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-15T16:46:00+00:00",
-  "last_success_at": "2026-12-15T16:46:00+00:00",
+  "checked_at": "2026-12-16T08:01:57+00:00",
+  "last_success_at": "2026-12-16T08:01:57+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "quixotic",
-    "date": "2026-12-15",
-    "source": "https://www.merriam-webster.com/word-of-the-day/quixotic-2026-12-15"
+    "word": "frisson",
+    "date": "2026-12-16",
+    "source": "https://www.merriam-webster.com/word-of-the-day/frisson-2026-12-16"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 53,
+  "pending_review": 54,
   "resolved_without_root": 0
 }
