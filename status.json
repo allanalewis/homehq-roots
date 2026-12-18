@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-17T23:36:38+00:00",
-  "last_success_at": "2026-12-17T23:36:38+00:00",
+  "checked_at": "2026-12-18T05:15:39+00:00",
+  "last_success_at": "2026-12-18T05:15:39+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "telegenic",
-    "date": "2026-12-17",
-    "source": "https://www.merriam-webster.com/word-of-the-day/telegenic-2026-12-17"
+    "word": "weasel word",
+    "date": "2026-12-18",
+    "source": "https://www.merriam-webster.com/word-of-the-day/weasel-word-2026-12-18"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 55,
+  "pending_review": 56,
   "resolved_without_root": 0
 }
