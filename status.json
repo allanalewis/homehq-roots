@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-19T01:15:18+00:00",
-  "last_success_at": "2026-12-19T01:15:18+00:00",
+  "checked_at": "2026-12-19T06:14:11+00:00",
+  "last_success_at": "2026-12-19T06:14:11+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "weasel word",
-    "date": "2026-12-18",
-    "source": "https://www.merriam-webster.com/word-of-the-day/weasel-word-2026-12-18"
+    "word": "contiguous",
+    "date": "2026-12-19",
+    "source": "https://www.merriam-webster.com/word-of-the-day/contiguous-2026-12-19"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 56,
+  "pending_review": 57,
   "resolved_without_root": 0
 }
