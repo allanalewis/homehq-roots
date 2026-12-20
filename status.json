@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-20T01:53:50+00:00",
-  "last_success_at": "2026-12-20T01:53:50+00:00",
+  "checked_at": "2026-12-20T08:04:22+00:00",
+  "last_success_at": "2026-12-20T08:04:22+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "contiguous",
-    "date": "2026-12-19",
-    "source": "https://www.merriam-webster.com/word-of-the-day/contiguous-2026-12-19"
+    "word": "repartee",
+    "date": "2026-12-20",
+    "source": "https://www.merriam-webster.com/word-of-the-day/repartee-2026-12-20"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 57,
+  "pending_review": 58,
   "resolved_without_root": 0
 }
