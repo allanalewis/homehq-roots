@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-22T23:51:37+00:00",
-  "last_success_at": "2026-12-22T23:51:37+00:00",
+  "checked_at": "2026-12-23T05:56:25+00:00",
+  "last_success_at": "2026-12-23T05:56:25+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "harbinger",
-    "date": "2026-12-22",
-    "source": "https://www.merriam-webster.com/word-of-the-day/harbinger-2026-12-22"
+    "word": "possum",
+    "date": "2026-12-23",
+    "source": "https://www.merriam-webster.com/word-of-the-day/possum-2026-12-23"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 60,
+  "pending_review": 61,
   "resolved_without_root": 0
 }
