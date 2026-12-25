@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-25T01:23:54+00:00",
-  "last_success_at": "2026-12-25T01:23:54+00:00",
+  "checked_at": "2026-12-25T08:57:49+00:00",
+  "last_success_at": "2026-12-25T08:57:49+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "advent",
-    "date": "2026-12-24",
-    "source": "https://www.merriam-webster.com/word-of-the-day/advent-2026-12-24"
+    "word": "genial",
+    "date": "2026-12-25",
+    "source": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 62,
+  "pending_review": 63,
   "resolved_without_root": 0
 }
