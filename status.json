@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-26T02:18:47+00:00",
-  "last_success_at": "2026-12-26T02:18:47+00:00",
+  "checked_at": "2026-12-26T09:51:51+00:00",
+  "last_success_at": "2026-12-26T09:51:51+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "genial",
-    "date": "2026-12-25",
-    "source": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25"
+    "word": "corollary",
+    "date": "2026-12-26",
+    "source": "https://www.merriam-webster.com/word-of-the-day/corollary-2026-12-26"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 63,
+  "pending_review": 64,
   "resolved_without_root": 0
 }
