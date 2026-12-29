@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-29T01:50:11+00:00",
-  "last_success_at": "2026-12-29T01:50:11+00:00",
+  "checked_at": "2026-12-29T09:29:22+00:00",
+  "last_success_at": "2026-12-29T09:29:22+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "umbra",
-    "date": "2026-12-28",
-    "source": "https://www.merriam-webster.com/word-of-the-day/umbra-2026-12-28"
+    "word": "stoic",
+    "date": "2026-12-29",
+    "source": "https://www.merriam-webster.com/word-of-the-day/stoic-2026-12-29"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 66,
+  "pending_review": 67,
   "resolved_without_root": 0
 }
