@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-31T02:38:16+00:00",
-  "last_success_at": "2026-12-31T02:38:16+00:00",
+  "checked_at": "2026-12-31T10:47:05+00:00",
+  "last_success_at": "2026-12-31T10:47:05+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "babel",
-    "date": "2026-12-30",
-    "source": "https://www.merriam-webster.com/word-of-the-day/babel-2026-12-30"
+    "word": "auspicious",
+    "date": "2026-12-31",
+    "source": "https://www.merriam-webster.com/word-of-the-day/auspicious-2026-12-31"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 68,
+  "pending_review": 69,
   "resolved_without_root": 0
 }
