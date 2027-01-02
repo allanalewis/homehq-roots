@@ -1,14 +1,14 @@
 {
-  "checked_at": "2027-01-02T03:26:43+00:00",
-  "last_success_at": "2027-01-02T03:26:43+00:00",
+  "checked_at": "2027-01-02T11:26:09+00:00",
+  "last_success_at": "2027-01-02T11:26:09+00:00",
   "feed_state": "ok",
   "latest_word": {
-    "word": "redux",
-    "date": "2027-01-01",
-    "source": "https://www.merriam-webster.com/word-of-the-day/redux-2027-01-01"
+    "word": "polymath",
+    "date": "2027-01-02",
+    "source": "https://www.merriam-webster.com/word-of-the-day/polymath-2027-01-02"
   },
   "catalog_version": 2,
   "root_count": 41,
-  "pending_review": 70,
+  "pending_review": 71,
   "resolved_without_root": 0
 }
